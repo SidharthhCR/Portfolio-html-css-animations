@@ -1,0 +1,253 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    font-family: "Oswald", sans-serif;
+}
+
+nav {
+    margin-left: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav img {
+    width: 120px;
+}
+
+nav li {
+    display: inline;
+    margin-right: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    font-size: 20px;
+    color: black;
+    font-weight: 600;
+}
+
+/* pseudo class */
+nav a:hover {
+    color: orange;
+    text-decoration: underline;
+}
+
+/* margin top100px,right0px,bottom0px,left100px */
+#home {
+    margin: 100px 0px 0px 100px;
+    position: relative;
+    height: 70vh;
+
+}
+
+.home-contents {
+    width: 26%;
+    text-align: justify;
+}
+
+.home-contents h1 {
+    font-family: "Edu NSW ACT Cursive", cursive;
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+.home-contents p {
+    margin-bottom: 20px;
+}
+.home-contents a {
+    text-decoration: none;
+    background-color: black;
+    padding: 8px;
+    color: wheat;
+    border-radius: 7px;
+}
+.home-contents span {
+    color: orange;
+    font-family: "Edu NSW ACT Cursive", cursive;
+}
+.home-images{
+    width: 50%;
+    height: 500px;
+    position: absolute;
+    right: 0px;
+    top: -100px; 
+    
+}
+.img{
+    position: absolute;
+    height: 100%;
+    left:0;
+    top: 0;
+    transition: left 3s,top 3s;
+}
+.home-images:hover #girl{
+    left: -60px;
+}
+.home-images:hover #shape{
+    top: -60px;
+}
+#about{
+    margin-left: 100px;
+}
+.main-head{
+    text-align: center;
+}
+.sub-head{
+    text-align: center;
+    color: green;
+}
+
+.about-container{
+    display: grid;
+    grid-template-columns: auto auto;
+    align-items: center;
+    gap: 100px;
+
+
+}
+.about-image img{
+    width: 90%;
+}
+.about-contents p{
+ text-align: justify;
+ margin-top: 50px;
+ margin-right: 100px;
+}
+.about-contents ul{
+font-weight: bolder;
+}
+.about-contents li{
+    margin: 20px;
+}
+.bars{
+    margin-left: 100px;
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    margin: 50px;
+    width: 80%;
+}
+.base-bar{
+    background-color: black;
+    height: 0.5rem;
+    width: 100%;
+    border-radius: 0.7rem;
+    position: absolute;
+    top: 30px;
+
+}
+.html-bar{
+    background-color: orange;
+    width: 86%;
+    position: absolute;
+}
+.css-bar{
+    background-color: orange;
+    width: 92%;
+    position: absolute;
+}
+.JS-bar{
+    background-color: orange;
+    width: 90%;
+    position: absolute;
+}
+.react-bar{
+    background-color: orange;
+    width: 94%;
+    position: absolute;
+}
+#skills{
+    margin-top: 50px;
+    margin-left: 100px;
+}
+#skill-container{
+    margin-top: 50px;
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 250px;
+}
+#skill-container .main-head{
+    text-align: center;
+}
+.contact-container{
+    
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    
+}
+.icons-container{
+   
+    height: 40px;
+    width: 40px;
+    padding: 20px;
+     font-size: 30px;
+}
+
+.icons-container a{
+    color: black;
+}
+.icons-container:hover {
+    background-image: linear-gradient(red,yellow);
+   border-radius: 60%; 
+   animation: rotate 4s;
+}
+@keyframes rotate {
+    0%{
+        transform: rotate(30deg);
+        background-image: linear-gradient(red,yellow);
+
+    }
+    25%{
+        transform: rotate(-300deg);
+        background-image: linear-gradient(red,yellow);
+
+    }
+    50%{
+        transform: rotate(30deg);
+        background-image: linear-gradient(red,yellow);
+
+    }
+    75%{
+        transform: rotate(-30deg);
+        background-image: linear-gradient(red,yellow);
+
+    }
+    100%{
+        transform: rotate(30deg);
+        background-image: linear-gradient(red,yellow);
+
+    }
+    
+}
+
+/* css animation :- an animation lets an element gradually change from one style to another*/
+/* keyframes */
+footer p{
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 20px;
+    font-weight: 600;
+
+}
+footer div{
+    float: right;
+    margin-right: 15px;
+    
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+::-webkit-scrollbar{
+    width: 10px;
+}
+::-webkit-scrollbar-track{
+    background-color: rgb(162, 162, 241);
+}
+::-webkit-scrollbar-thumb{
+    background-color: orange;
+    border-radius: 10px;
+}
